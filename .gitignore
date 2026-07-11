@@ -1,0 +1,29 @@
+# Python cache and virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+
+# IDE and OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated recipe output and local test assets
+recipe.json
+extracted_sample.json
+fc2_90.json
+vermi_after_fix.json
+vermi_alt.json
+_open_folder_test/
+_asset_test/
+
+# Optional local runtime logs
+*.log
